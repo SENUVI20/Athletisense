@@ -1,0 +1,12 @@
+node_modules
+npm-debug.log
+.env
+.git
+.gitignore
+README.md
+*.md
+
+# Sensitive data and credentials
+performance-monitering-glove-firebase-adminsdk.json
+athlete_training_data.json
+import_json_to_firebase.js
